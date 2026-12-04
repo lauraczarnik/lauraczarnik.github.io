@@ -17,6 +17,7 @@ window.SITE_I18N = {
       conocimientos: "Conocimientos básicos: Lucha escénica y manejo de armas"
     },
     footer: {
+      // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
       representante: "Representante",
       sigueme: "Sígueme"
     },
@@ -43,18 +44,20 @@ window.SITE_I18N = {
       hero_kicker: "ACTRIZ",
       videobook_btn: "VIDEOBOOK",
       about_kicker: "Sobre mí",
-      about_bio: `Laura Czarnik es una actriz polaca criada en Madrid, España, trilingüe en español, inglés y polaco.
-                  <br>Su cortometraje "Gracias por nada" ha ganado el Premio del Jurado a Mejor Arte en Corto en el Festival La Raíz, con nominaciones en Festimatge, el Festival de Cortos Rodinia, el FFICAB de Albacete y los IV Premis Costa Brava.
-                  <br>Formada en Central de Cine y Work in Progress, combina 8 años de gimnasia rítmica con formación en danza en varios estilos y conocimientos básicos de lucha escénica y manejo de armas.`,
+      about_bio: `Soy Laura Czarnik, actriz polaca criada en Madrid. Hablo español, inglés y polaco, y donde más cómoda me siento es en el drama.
+                  <br><br>Mi primer cortometraje, "Gracias por nada", ha recorrido festivales de varios países y ha ganado, entre otros, el Premio del Jurado en el Festival La Raíz y el premio a Mejor Actor Protagonista en los Premis Cinema Costa Brava.
+                  <br><br>Practiqué gimnasia rítmica durante 8 años y me formé en danza, y también en lucha escénica y manejo de armas.`,
       book_kicker: "BOOK",
       videobook_kicker: "INTERPRETACIÓN"
     },
     about: {
       breadcrumb_kicker: "SOBRE MÍ",
       section_kicker: "Sobre mí",
-      bio: `Laura Czarnik es una actriz polaca criada en Madrid, España, que se mueve con la misma naturalidad entre el drama, la acción y el cine de época. Trilingüe en español, inglés y polaco, su origen europeo la convierte en una pieza poco común en el mapa de casting español: apta tanto para producciones nacionales como para coproducciones con Polonia y el resto de Europa del Este.
-             <br>Formada en Central de Cine y Work in Progress, ha protagonizado los videoclips "Tu nene" (Dasoul) y "Boomerang" (Adexe y Nau), y ha participado en cortometrajes como "Dissonantia", "Mirage" y "El Conticinio". Su cortometraje "Gracias por nada" ha sido premiado con el Premio del Jurado a Mejor Arte en Corto en el Festival La Raíz, y ha recibido nominaciones en Festimatge (31º Trofeu Torretes de Curtmetratges), el Festival de Cortos Rodinia, el FFICAB de Albacete y los IV Premis Costa Brava (Mejor Cortometraje y Mejor Guión Original o Adaptado).
-             <br>Con 8 años de gimnasia rítmica y formación en danza desde niña en varios estilos, además de conocimientos básicos de lucha escénica y manejo de armas, aprende coreografías y movimiento escénico con rapidez, aportando a cada personaje una base física entrenada.`
+      bio: `Soy Laura Czarnik, actriz polaca criada en Madrid. Hablo español, inglés y polaco, y donde más cómoda me siento es en el drama.
+             <br><br>Me atraen los personajes que no son lo que parecen: los que esconden cosas, tienen un trasfondo emocional y mucho mundo interior. Me gusta trabajar lo que piensan y lo que callan. Ahora mismo estoy explorando también mi faceta cómica y lo estoy disfrutando mucho.
+             <br><br>Practiqué gimnasia rítmica durante 8 años y me formé en danza en varios estilos, así que me siento muy cómoda con lo físico. Además, hice un curso de manejo de armas y lucha escénica que me encantaría poner en práctica en producciones de acción.
+             <br><br>Me he formado en Central de Cine y Work in Progress. He protagonizado los videoclips "Tu nene" (Dasoul) y "Boomerang" (Adexe y Nau), y he participado en los cortometrajes "Sueño Roto", "Mirage" y "El Conticinio".
+             <br><br>Mi primer cortometraje, "Gracias por nada", ha tenido un recorrido de festivales que no es habitual en un debut. Sus directores ganaron el premio a Mejores Directores Emergentes en Nueva York (NYCIFIF), y el corto ha recibido también el Premio del Jurado en el Festival La Raíz, Mejor Actor Protagonista en los Premis Cinema Costa Brava y premios en Kioto y en Chivasso (Italia), además de selección oficial en Festimatge, Rodinia y el FFICAB de Albacete, entre otros.`
     },
     book: {
       filter_todo: "TODO",
@@ -97,6 +100,7 @@ window.SITE_I18N = {
       conocimientos: "Basic knowledge: Stage combat and weapons handling"
     },
     footer: {
+      // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
       representante: "Representation",
       sigueme: "Follow me"
     },
@@ -123,18 +127,20 @@ window.SITE_I18N = {
       hero_kicker: "ACTRESS",
       videobook_btn: "VIDEOBOOK",
       about_kicker: "About Me",
-      about_bio: `Laura Czarnik is a Polish actress raised in Madrid, Spain, trilingual in Spanish, English and Polish.
-                  <br>Her short film "Gracias por nada" won the Jury Award for Best Art House Short at the Festival La Raíz, with nominations at Festimatge, the Rodinia Short Film Festival, FFICAB Albacete and the 4th Costa Brava Awards.
-                  <br>Trained at Central de Cine and Work in Progress, she combines 8 years of rhythmic gymnastics with training in various dance styles and basic knowledge of stage combat and weapons handling.`,
+      about_bio: `I'm Laura Czarnik, a Polish actress raised in Madrid. I speak Spanish, English and Polish, and I feel most at home in drama.
+                  <br><br>My first short film, "Gracias por nada", has toured festivals in several countries and has won, among others, the Jury Prize at the La Raíz Festival and Best Leading Actor at the Premis Cinema Costa Brava.
+                  <br><br>I practiced rhythmic gymnastics for 8 years and trained in dance, as well as in stage combat and weapons handling.`,
       book_kicker: "BOOK",
       videobook_kicker: "ACTING"
     },
     about: {
       breadcrumb_kicker: "ABOUT ME",
       section_kicker: "About Me",
-      bio: `Laura Czarnik is a Polish actress raised in Madrid, Spain, who moves with equal ease between drama, action and period pieces. Trilingual in Spanish, English and Polish, her European background makes her a rare fit on the Spanish casting scene: equally suited to national productions and co-productions with Poland and the rest of Eastern Europe.
-             <br>Trained at Central de Cine and Work in Progress, she has starred in the music videos "Tu nene" (Dasoul) and "Boomerang" (Adexe y Nau), and has appeared in short films such as "Dissonantia", "Mirage" and "El Conticinio". Her short film "Gracias por nada" won the Jury Award for Best Art House Short at the Festival La Raíz, and has received nominations at Festimatge (31st Trofeu Torretes de Curtmetratges), the Rodinia Short Film Festival, FFICAB Albacete and the 4th Costa Brava Awards (Best Short Film and Best Original or Adapted Screenplay).
-             <br>With 8 years of rhythmic gymnastics and dance training since childhood across various styles, plus basic knowledge of stage combat and weapons handling, she picks up choreography and stage movement quickly, bringing a well-trained physicality to every character.`
+      bio: `I'm Laura Czarnik, a Polish actress raised in Madrid. I speak Spanish, English and Polish, and I feel most at home in drama.
+             <br><br>I'm drawn to characters who aren't what they seem: those who hide things, with an emotional backstory and a rich inner world. I love working on what they think and what they leave unsaid. Right now I'm also exploring my comedic side, and I'm enjoying it a lot.
+             <br><br>I practiced rhythmic gymnastics for 8 years and trained in several dance styles, so I feel very comfortable with physical work. I also took a course in weapons handling and stage combat that I'd love to put to use in action productions.
+             <br><br>I trained at Central de Cine and Work in Progress. I starred in the music videos "Tu nene" (Dasoul) and "Boomerang" (Adexe and Nau), and I've appeared in the short films "Sueño Roto", "Mirage" and "El Conticinio".
+             <br><br>My first short film, "Gracias por nada" ("Thanks for Nothin"), has had a festival run that is unusual for a debut. Its directors won Best Emerging Directors in New York (NYCIFIF), and the film has also received the Jury Prize at the La Raíz Festival, Best Leading Actor at the Premis Cinema Costa Brava and awards in Kyoto and Chivasso (Italy), as well as official selection at Festimatge, Rodinia and FFICAB in Albacete, among others.`
     },
     book: {
       filter_todo: "ALL",
@@ -177,6 +183,7 @@ window.SITE_I18N = {
       conocimientos: "Podstawowa wiedza: walka sceniczna i posługiwanie się bronią"
     },
     footer: {
+      // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
       representante: "Reprezentacja",
       sigueme: "Obserwuj mnie"
     },
@@ -203,18 +210,20 @@ window.SITE_I18N = {
       hero_kicker: "AKTORKA",
       videobook_btn: "VIDEOBOOK",
       about_kicker: "O mnie",
-      about_bio: `Laura Czarnik jest polską aktorką wychowaną w Madrycie, w Hiszpanii, mówi biegle po hiszpańsku, angielsku i polsku.
-                  <br>Jej krótki metraż "Gracias por nada" zdobył Nagrodę Jury dla Najlepszego Krótkiego Filmu Artystycznego na festiwalu La Raíz, z nominacjami na festiwalach Festimatge, Rodinia Short Film Festival, FFICAB Albacete oraz IV edycji Costa Brava Awards.
-                  <br>Wykształcona w Central de Cine i Work in Progress, łączy 8 lat gimnastyki artystycznej z nauką tańca w różnych stylach oraz podstawową wiedzą z zakresu walki scenicznej i posługiwania się bronią.`,
+      about_bio: `Jestem Laura Czarnik, polska aktorka wychowana w Madrycie. Mówię po hiszpańsku, angielsku i polsku, a najlepiej czuję się w dramacie.
+                  <br><br>Mój pierwszy film krótkometrażowy, „Gracias por nada”, przeszedł drogę przez festiwale w wielu krajach i zdobył między innymi Nagrodę Jury na festiwalu La Raíz oraz nagrodę dla najlepszego aktora pierwszoplanowego na Premis Cinema Costa Brava.
+                  <br><br>Przez 8 lat uprawiałam gimnastykę artystyczną i uczyłam się tańca, a także walki scenicznej i posługiwania się bronią.`,
       book_kicker: "BOOK",
       videobook_kicker: "AKTORSTWO"
     },
     about: {
       breadcrumb_kicker: "O MNIE",
       section_kicker: "O mnie",
-      bio: `Laura Czarnik to polska aktorka wychowana w Madrycie, w Hiszpanii, która porusza się z równą swobodą w dramacie, akcji i kinie kostiumowym. Mówiąc biegle po hiszpańsku, angielsku i polsku, dzięki swoim europejskim korzeniom jest rzadkością na hiszpańskiej scenie castingowej: pasuje zarówno do produkcji krajowych, jak i koprodukcji z Polską i resztą Europy Wschodniej.
-             <br>Wykształcona w Central de Cine i Work in Progress, zagrała główne role w teledyskach "Tu nene" (Dasoul) i "Boomerang" (Adexe y Nau), a także wystąpiła w krótkometrażówkach takich jak "Dissonantia", "Mirage" i "El Conticinio". Jej krótki metraż "Gracias por nada" zdobył Nagrodę Jury dla Najlepszego Krótkiego Filmu Artystycznego na festiwalu La Raíz, a także nominacje na festiwalu Festimatge (31. edycja Trofeu Torretes de Curtmetratges), Rodinia Short Film Festival, FFICAB Albacete oraz IV edycji Costa Brava Awards (Najlepszy Krótki Metraż i Najlepszy Scenariusz Oryginalny lub Adaptowany).
-             <br>Dzięki 8 latom gimnastyki artystycznej i nauce tańca w różnych stylach od dziecka, a także podstawowej wiedzy z zakresu walki scenicznej i posługiwania się bronią, szybko przyswaja choreografie i ruch sceniczny, wnosząc do każdej postaci wytrenowaną fizyczność.`
+      bio: `Jestem Laura Czarnik, polska aktorka wychowana w Madrycie. Mówię po hiszpańsku, angielsku i polsku, a najlepiej czuję się w dramacie.
+             <br><br>Przyciągają mnie postacie, które nie są tym, czym się wydają: ukrywają różne rzeczy, mają emocjonalne tło i bogaty świat wewnętrzny. Lubię pracować nad tym, co myślą i o czym milczą. Teraz odkrywam też swoją komediową stronę i bardzo mi się to podoba.
+             <br><br>Przez 8 lat uprawiałam gimnastykę artystyczną i uczyłam się tańca w różnych stylach, dlatego bardzo dobrze czuję się w pracy z ciałem. Ukończyłam też kurs posługiwania się bronią i walki scenicznej, który chętnie wykorzystałabym w produkcjach akcji.
+             <br><br>Kształciłam się w Central de Cine i Work in Progress. Zagrałam główną rolę w teledyskach „Tu nene” (Dasoul) i „Boomerang” (Adexe i Nau) oraz wystąpiłam w filmach krótkometrażowych „Sueño Roto”, „Mirage” i „El Conticinio”.
+             <br><br>Mój pierwszy film krótkometrażowy, „Gracias por nada” („Thanks for Nothin”), przeszedł festiwalową drogę, jakiej rzadko doświadcza debiut. Jego reżyserzy zdobyli w Nowym Jorku nagrodę dla Najlepszych Wschodzących Reżyserów (NYCIFIF), a film otrzymał także Nagrodę Jury na festiwalu La Raíz, nagrodę dla najlepszego aktora pierwszoplanowego na Premis Cinema Costa Brava oraz nagrody w Kioto i Chivasso (Włochy), a także oficjalną selekcję na Festimatge, Rodinia i FFICAB w Albacete, między innymi.`
     },
     book: {
       filter_todo: "WSZYSTKO",

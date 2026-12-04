@@ -367,71 +367,129 @@
        <!-- Añade Font Awesome en el <head> de tu HTML si no lo tienes -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
-<footer id="contact" class="footer-bg footer-p" style="background: #cc866c; padding: 10px 0; font-family: 'Playfair Display', serif;">
+<!-- contact-area -->
+<section id="contact" class="contact-area pt-95 pb-60" style="background:#cc866c;">
+    <div class="section-title center-align mb-50 text-center">
+        <h2 data-i18n="contact.title">Contacto</h2>
+    </div>
+    <div class="container">
+        <style>
+            .contact-form {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+            .contact-form input[type="email"],
+            .contact-form textarea {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 15px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+                font-size: 16px;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+            }
+            .contact-form textarea {
+                height: 150px;
+                resize: vertical;
+            }
+            .contact-form button {
+                display: block;
+                width: 100%;
+                padding: 12px;
+                background-color: #cc866c;
+                border: none;
+                border-radius: 5px;
+                color: white;
+                font-weight: bold;
+                font-size: 18px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+            .contact-form button:hover {
+                background-color: #b26f56;
+            }
+        </style>
+
+        <form action="https://formsubmit.co/lauraszmigielska.actriz@gmail.com" method="POST" class="contact-form">
+            <input name="email" type="email" placeholder="Tu correo..." data-i18n-attr="placeholder:contact.email_placeholder" required>
+            <textarea name="message" placeholder="Tu mensaje..." data-i18n-attr="placeholder:contact.message_placeholder" required></textarea>
+            <button type="submit" data-i18n="contact.send_btn">Enviar</button>
+        </form>
+    </div>
+</section>
+<!-- contact-area-end -->
+
+<!-- footer -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<footer id="footer-redes" class="footer-bg footer-p" style="background: #cc866c; padding: 10px 0; font-family: 'Playfair Display', serif;">
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Feather Icons CDN -->
   <script src="https://unpkg.com/feather-icons"></script>
 
-  <div class="footer-top pt-70 pb-40">
+  <div class="footer-top pt-20 pb-20">
     <div class="container" style="max-width: 900px; margin: 0 auto;">
-      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 100px;">
 
-        <!-- Columna izquierda: Datos Representante -->
-        <div style="flex: 1; min-width: 280px; max-width: 320px; color: #131819; font-family: 'Open Sans', sans-serif;">
-          <h3 style="color: #131819; margin-bottom: 15px; font-size: 22px; font-family: 'Playfair Display', serif; font-weight: 700;" data-i18n="footer.representante">Representante</h3>
-          <p style="margin: 5px 0; font-size: 15px;"><strong>Marieta Berenguer</strong></p>
-          <p style="margin: 5px 0; font-size: 15px; display: flex; align-items: center; gap: 6px;">
-            <i data-feather="mail" style="width: 16px; height: 16px; stroke-width: 1.5;"></i> 
-            <a href="mailto:talent@marietaberenguer.com" style="color: #131819; text-decoration: none;">talent@marietaberenguer.com</a>
-          </p>
-          <p style="margin: 5px 0; font-size: 15px; display: flex; align-items: center; gap: 6px;">
-            <i data-feather="phone" style="width: 16px; height: 16px; stroke-width: 1.5;"></i> 
-            <a href="tel:+34645692068" style="color: #131819; text-decoration: none;">+34 645 692 068</a>
-          </p>
-          <!-- <p style="margin: 5px 0; font-size: 15px; display: flex; align-items: center; gap: 6px;">
-            <i data-feather="map-pin" style="width: 16px; height: 16px; stroke-width: 1.5;"></i> 
-            Madrid, España
-          </p> -->
-        </div>
-
-        <!-- Columna derecha: Redes Sociales -->
-        <div style="flex: 1; min-width: 280px; max-width: 320px; color: #131819; font-family: 'Open Sans', sans-serif;">
-          <h3 style="color: #131819; margin-bottom: 12px; font-size: 22px; font-family: 'Playfair Display', serif; font-weight: 700;" data-i18n="footer.sigueme">Sígueme</h3>
-          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 15px;">
-            <li>
-              <a href="https://www.youtube.com/@LauraCzarnik.actriz" target="_blank" rel="noopener noreferrer" 
-                 style="color: #131819; text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s ease;">
-                <i data-feather="youtube" style="width: 20px; height: 20px;"></i> YouTube
-              </a>
-            </li>
-            <li>
-              <a href="https://www.instagram.com/lauraczarnik" target="_blank" rel="noopener noreferrer" 
-                 style="color: #131819; text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s ease;">
-                <i data-feather="instagram" style="width: 20px; height: 20px;"></i> Instagram
-              </a>
-            </li>
-            <li>
-              <a href="https://www.imdb.com/es-es/name/nm16708955/?ref_=pro_nm_visitcons" target="_blank" rel="noopener noreferrer" 
-                 style="color: #131819; text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s ease;">
-                <i data-feather="film" style="width: 20px; height: 20px;"></i> IMDb
-              </a>
-            </li>
-          </ul>
-        </div>
-
+      <!--
+      ================= REPRESENTANTE (desactivado, por si lo retomo) =================
+      <div style="flex: 1; min-width: 280px; max-width: 320px; color: #131819; font-family: 'Open Sans', sans-serif;">
+        <h3 style="color: #131819; margin-bottom: 15px; font-size: 22px; font-family: 'Playfair Display', serif; font-weight: 700;" data-i18n="footer.representante">Representante</h3>
+        <p style="margin: 5px 0; font-size: 15px;"><strong>Marieta Berenguer</strong></p>
+        <p style="margin: 5px 0; font-size: 15px; display: flex; align-items: center; gap: 6px;">
+          <i data-feather="mail" style="width: 16px; height: 16px; stroke-width: 1.5;"></i>
+          <a href="mailto:talent@marietaberenguer.com" style="color: #131819; text-decoration: none;">talent@marietaberenguer.com</a>
+        </p>
+        <p style="margin: 5px 0; font-size: 15px; display: flex; align-items: center; gap: 6px;">
+          <i data-feather="phone" style="width: 16px; height: 16px; stroke-width: 1.5;"></i>
+          <a href="tel:+34645692068" style="color: #131819; text-decoration: none;">+34 645 692 068</a>
+        </p>
+        <p style="margin: 5px 0; font-size: 15px; display: flex; align-items: center; gap: 6px;">
+          <i data-feather="map-pin" style="width: 16px; height: 16px; stroke-width: 1.5;"></i>
+          Madrid, España
+        </p>
       </div>
+      Para retomarlo: sacar este bloque del comentario y ponerlo dentro de un
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:100px;"> junto con "Sígueme".
+      ================================================================================
+      -->
+
+      <!-- Sígueme (redes en horizontal) -->
+      <div style="color: #131819; font-family: 'Open Sans', sans-serif; text-align: center;">
+        <h3 style="color: #131819; margin-bottom: 15px; font-size: 22px; font-family: 'Playfair Display', serif; font-weight: 700;" data-i18n="footer.sigueme">Sígueme</h3>
+        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 30px; font-size: 15px;">
+          <li>
+            <a href="https://www.youtube.com/@LauraCzarnik.actriz" target="_blank" rel="noopener noreferrer"
+               style="color: #131819; text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s ease;">
+              <i data-feather="youtube" style="width: 20px; height: 20px;"></i> YouTube
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/lauraczarnik" target="_blank" rel="noopener noreferrer"
+               style="color: #131819; text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s ease;">
+              <i data-feather="instagram" style="width: 20px; height: 20px;"></i> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.imdb.com/es-es/name/nm16708955/?ref_=pro_nm_visitcons" target="_blank" rel="noopener noreferrer"
+               style="color: #131819; text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s ease;">
+              <i data-feather="film" style="width: 20px; height: 20px;"></i> IMDb
+            </a>
+          </li>
+        </ul>
+      </div>
+
     </div>
   </div>
 
   <style>
     /* Hover cobre para enlaces e íconos */
-    #contact a:hover {
-      color: #8a4f36; /* cobre elegante */
+    #footer-redes a:hover {
+      color: #8a4f36;
     }
-
-    #contact a:hover svg {
+    #footer-redes a:hover svg {
       stroke: #8a4f36;
     }
   </style>
@@ -440,10 +498,7 @@
     feather.replace()
   </script>
 </footer>
-
-
-
-        <!-- footer-end -->
+<!-- footer-end -->
 
 		<!-- JS here -->
         <script src="js/vendor/modernizr-3.5.0.min.js"></script>
