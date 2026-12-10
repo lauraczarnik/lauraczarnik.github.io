@@ -7,7 +7,7 @@
     send_btn: "Enviar",
     sending: "Enviando...",
     sent: "¡Mensaje enviado! Gracias por escribirme.",
-    send_error: "No se ha podido enviar el mensaje. Inténtalo de nuevo en unos minutos."
+    send_error: "No se ha podido enviar el mensaje. Puede contactarme a través del correo"
   };
 
   // Cambia el texto y su data-i18n, para que también se traduzca al cambiar de idioma.
@@ -20,6 +20,7 @@
   function setup(form) {
     var button = form.querySelector('button[type="submit"]');
     var endpoint = form.action.replace(HOST, HOST + "ajax/");
+    var email = form.action.slice(HOST.length);
     var sending = false;
 
     // Campo trampa invisible: si un bot lo rellena, FormSubmit descarta el mensaje.
@@ -36,14 +37,24 @@
     form.appendChild(status);
 
     function showStatus(key) {
-      setText(status, key);
+      var text = document.createElement("span");
+      setText(text, key);
+      status.textContent = "";
+      status.appendChild(text);
+      if (key === "send_error") {
+        var link = document.createElement("a");
+        link.href = "mailto:" + email;
+        link.textContent = email;
+        link.style.cssText = "color:#fff;text-decoration:underline;font-weight:bold;overflow-wrap:anywhere";
+        status.appendChild(document.createTextNode(" "));
+        status.appendChild(link);
+      }
       status.style.cssText = "margin:15px 0 0;padding:12px;border-radius:5px;" +
         "text-align:center;font-size:16px;color:#fff;background:" +
         (key === "sent" ? "#131819" : "#8f1d1d");
     }
 
     function clearStatus() {
-      status.removeAttribute("data-i18n");
       status.removeAttribute("style");
       status.textContent = "";
     }

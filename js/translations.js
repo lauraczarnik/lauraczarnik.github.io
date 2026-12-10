@@ -41,7 +41,7 @@ window.SITE_I18N = {
       send_btn: "Enviar",
       sending: "Enviando...",
       sent: "¡Mensaje enviado! Gracias por escribirme.",
-      send_error: "No se ha podido enviar el mensaje. Inténtalo de nuevo en unos minutos."
+      send_error: "No se ha podido enviar el mensaje. Puede contactarme a través del correo"
     },
     index: {
       hero_kicker: "ACTRIZ",
@@ -127,7 +127,7 @@ window.SITE_I18N = {
       send_btn: "Send",
       sending: "Sending...",
       sent: "Message sent! Thank you for getting in touch.",
-      send_error: "Your message could not be sent. Please try again in a few minutes."
+      send_error: "Your message could not be sent. You can contact me by email at"
     },
     index: {
       hero_kicker: "ACTRESS",
@@ -213,7 +213,7 @@ window.SITE_I18N = {
       send_btn: "Wyślij",
       sending: "Wysyłanie...",
       sent: "Wiadomość wysłana! Dziękuję za kontakt.",
-      send_error: "Nie udało się wysłać wiadomości. Spróbuj ponownie za kilka minut."
+      send_error: "Nie udało się wysłać wiadomości. Można się ze mną skontaktować, pisząc na adres"
     },
     index: {
       hero_kicker: "AKTORKA",
