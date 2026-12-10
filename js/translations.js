@@ -1,4 +1,4 @@
-/* Diccionario de traducciones del sitio (ES / EN / PL). */
+/* Traducciones del sitio. El texto en español visible está en los .html; tras cambiar algo, ejecuta: node herramientas/generar-idiomas.js */
 window.SITE_I18N = {
   es: {
     nav: {
@@ -22,15 +22,15 @@ window.SITE_I18N = {
       sigueme: "Sígueme"
     },
     meta: {
-      index_title: "Laura Czarnik | Actriz polaca en Madrid",
+      index_title: "Laura Czarnik | Actriz polaca y trilingüe en Madrid",
       index_desc: "Laura Czarnik, actriz polaca criada en Madrid. Interpretación en cine, cortometrajes y videoclips. Español, inglés y polaco. Mira su videobook, book y CV.",
-      about_title: "Sobre mí | Laura Czarnik, actriz en Madrid",
+      about_title: "Sobre mí | Laura Czarnik, actriz polaca criada en Madrid",
       about_desc: "Conoce a Laura Czarnik: actriz trilingüe formada en Central de Cine y Work in Progress, con trabajos en cortometrajes premiados y videoclips. Descarga su CV.",
-      book_title: "Book de fotos | Laura Czarnik, actriz",
+      book_title: "Book de fotos de Laura Czarnik | Actriz en Madrid",
       book_desc: "Book de la actriz Laura Czarnik: retratos actorales, fotos de gimnasia rítmica y danza, y fotogramas de sus trabajos.",
-      portfolio_title: "Videobook y escenas | Laura Czarnik, actriz",
+      portfolio_title: "Videobook y escenas de Laura Czarnik | Actriz en Madrid",
       portfolio_desc: "Videobook de la actriz Laura Czarnik y escenas de drama, thriller, época y en polaco, además de vídeos de baile y lucha escénica.",
-      contact_title: "Contacto | Laura Czarnik, actriz en Madrid",
+      contact_title: "Contacto y castings | Laura Czarnik, actriz en Madrid",
       contact_desc: "Contacta con la actriz Laura Czarnik para castings, cine, series, publicidad y videoclips. Reside en Madrid y habla español, inglés y polaco."
     },
     contact: {
@@ -109,15 +109,15 @@ window.SITE_I18N = {
       sigueme: "Follow me"
     },
     meta: {
-      index_title: "Laura Czarnik | Polish actress in Madrid",
-      index_desc: "Laura Czarnik, a Polish actress raised in Madrid. Film, short films and music videos. Spanish, English and Polish. Watch her videobook and see her photos and CV.",
-      about_title: "About me | Laura Czarnik, actress in Madrid",
+      index_title: "Laura Czarnik | Trilingual Polish actress in Madrid",
+      index_desc: "Laura Czarnik, a Polish actress raised in Madrid. Film, short films and music videos. Spanish, English and Polish. See her videobook, photos and CV.",
+      about_title: "About me | Laura Czarnik, Polish actress raised in Madrid",
       about_desc: "Meet Laura Czarnik: a trilingual actress trained at Central de Cine and Work in Progress, with award-winning short films and music videos. Download her CV.",
-      book_title: "Photo book | Laura Czarnik, actress",
+      book_title: "Laura Czarnik's photo book | Actress in Madrid",
       book_desc: "Photo book of actress Laura Czarnik: acting portraits, rhythmic gymnastics and dance photos, and stills from her work.",
-      portfolio_title: "Videobook and scenes | Laura Czarnik, actress",
+      portfolio_title: "Laura Czarnik's videobook and scenes | Actress in Madrid",
       portfolio_desc: "Videobook of actress Laura Czarnik, with drama, thriller, period and Polish-language scenes, plus dance and stage combat videos.",
-      contact_title: "Contact | Laura Czarnik, actress in Madrid",
+      contact_title: "Contact and castings | Laura Czarnik, actress in Madrid",
       contact_desc: "Contact actress Laura Czarnik for castings, film, series, commercials and music videos. Based in Madrid, she speaks Spanish, English and Polish."
     },
     contact: {
@@ -196,15 +196,15 @@ window.SITE_I18N = {
       sigueme: "Obserwuj mnie"
     },
     meta: {
-      index_title: "Laura Czarnik | Polska aktorka w Madrycie",
+      index_title: "Laura Czarnik | Trójjęzyczna polska aktorka w Madrycie",
       index_desc: "Laura Czarnik, polska aktorka wychowana w Madrycie. Film, krótkie metraże i teledyski. Hiszpański, angielski i polski. Zobacz videobook, zdjęcia i CV.",
-      about_title: "O mnie | Laura Czarnik, aktorka w Madrycie",
+      about_title: "O mnie | Laura Czarnik, polska aktorka z Madrytu",
       about_desc: "Poznaj Laurę Czarnik: trójjęzyczną aktorkę po szkołach Central de Cine i Work in Progress, znaną z nagradzanych filmów krótkometrażowych i teledysków.",
-      book_title: "Zdjęcia | Laura Czarnik, aktorka",
+      book_title: "Zdjęcia Laury Czarnik | Aktorka w Madrycie",
       book_desc: "Book aktorki Laury Czarnik: portrety aktorskie, zdjęcia z gimnastyki artystycznej i tańca oraz kadry z jej prac.",
-      portfolio_title: "Videobook i sceny | Laura Czarnik, aktorka",
+      portfolio_title: "Videobook i sceny Laury Czarnik | Aktorka w Madrycie",
       portfolio_desc: "Videobook aktorki Laury Czarnik oraz sceny dramatyczne, kostiumowe, z thrillera i po polsku, a także nagrania tańca i walki scenicznej.",
-      contact_title: "Kontakt | Laura Czarnik, aktorka w Madrycie",
+      contact_title: "Kontakt i castingi | Laura Czarnik, aktorka w Madrycie",
       contact_desc: "Skontaktuj się z aktorką Laurą Czarnik w sprawie castingów, filmów, seriali, reklam i teledysków. Mieszka w Madrycie, mówi po hiszpańsku, angielsku i polsku."
     },
     contact: {

@@ -1,8 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lauraczarnikactriz.com/</loc></url>
-  <url><loc>https://lauraczarnikactriz.com/about.html</loc></url>
-  <url><loc>https://lauraczarnikactriz.com/book.html</loc></url>
-  <url><loc>https://lauraczarnikactriz.com/portfolio.html</loc></url>
-  <url><loc>https://lauraczarnikactriz.com/contact.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lauraczarnikactriz.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/pl/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/book.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/book.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/book.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/book.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/pl/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/book.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/book.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/book.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/book.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/en/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/book.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/book.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/book.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/book.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/pl/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/en/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/pl/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/contact.html"/>
+  </url>
 </urlset>
