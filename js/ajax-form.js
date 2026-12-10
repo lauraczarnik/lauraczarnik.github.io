@@ -1,48 +1,107 @@
-$(function() {
+/* Envía los formularios de contacto por AJAX (FormSubmit) sin salir de la página.
+   Sin JavaScript, el formulario sigue funcionando con su envío normal. */
+(function () {
+  var HOST = "https://formsubmit.co/";
+  var TIMEOUT_MS = 20000;
+  var FALLBACK = {
+    send_btn: "Enviar",
+    sending: "Enviando...",
+    sent: "¡Mensaje enviado! Gracias por escribirme.",
+    send_error: "No se ha podido enviar el mensaje. Inténtalo de nuevo en unos minutos."
+  };
 
-	// Get the form.
-	var form = $('#contact-form');
+  // Cambia el texto y su data-i18n, para que también se traduzca al cambiar de idioma.
+  function setText(el, key) {
+    var dict = (window.SITE_I18N || {})[document.documentElement.lang] || {};
+    el.setAttribute("data-i18n", "contact." + key);
+    el.textContent = (dict.contact && dict.contact[key]) || FALLBACK[key];
+  }
 
-	// Get the messages div.
-	var formMessages = $('.ajax-response');
+  function setup(form) {
+    var button = form.querySelector('button[type="submit"]');
+    var endpoint = form.action.replace(HOST, HOST + "ajax/");
+    var sending = false;
 
-	// Set up an event listener for the contact form.
-	$(form).submit(function(e) {
-		// Stop the browser from submitting the form.
-		e.preventDefault();
+    // Campo trampa invisible: si un bot lo rellena, FormSubmit descarta el mensaje.
+    var honey = document.createElement("input");
+    honey.type = "text";
+    honey.name = "_honey";
+    honey.tabIndex = -1;
+    honey.autocomplete = "off";
+    honey.style.display = "none";
+    form.appendChild(honey);
 
-		// Serialize the form data.
-		var formData = $(form).serialize();
+    var status = document.createElement("p");
+    status.setAttribute("role", "status");
+    form.appendChild(status);
 
-		// Submit the form using AJAX.
-		$.ajax({
-			type: 'POST',
-			url: $(form).attr('action'),
-			data: formData
-		})
-		.done(function(response) {
-			// Make sure that the formMessages div has the 'success' class.
-			$(formMessages).removeClass('error');
-			$(formMessages).addClass('success');
+    function showStatus(key) {
+      setText(status, key);
+      status.style.cssText = "margin:15px 0 0;padding:12px;border-radius:5px;" +
+        "text-align:center;font-size:16px;color:#fff;background:" +
+        (key === "sent" ? "#131819" : "#8f1d1d");
+    }
 
-			// Set the message text.
-			$(formMessages).text(response);
+    function clearStatus() {
+      status.removeAttribute("data-i18n");
+      status.removeAttribute("style");
+      status.textContent = "";
+    }
 
-			// Clear the form.
-			$('#contact-form input,#contact-form textarea').val('');
-		})
-		.fail(function(data) {
-			// Make sure that the formMessages div has the 'error' class.
-			$(formMessages).removeClass('success');
-			$(formMessages).addClass('error');
+    // Abre la conexión cuando se empieza a escribir, para que el envío sea más rápido.
+    form.addEventListener("focusin", function () {
+      var link = document.createElement("link");
+      link.rel = "preconnect";
+      link.href = HOST;
+      link.crossOrigin = "anonymous";
+      document.head.appendChild(link);
+    }, { once: true });
 
-			// Set the message text.
-			if (data.responseText !== '') {
-				$(formMessages).text(data.responseText);
-			} else {
-				$(formMessages).text('Oops! An error occured and your message could not be sent.');
-			}
-		});
-	});
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (sending) return;
 
-});
+      var data = {};
+      new FormData(form).forEach(function (value, name) { data[name] = value; });
+
+      sending = true;
+      button.disabled = true;
+      setText(button, "sending");
+      clearStatus();
+
+      var controller = new AbortController();
+      var timer = setTimeout(function () { controller.abort(); }, TIMEOUT_MS);
+
+      fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(data),
+        signal: controller.signal
+      })
+        .then(function (res) {
+          return res.json().then(function (body) {
+            // FormSubmit devuelve success como texto: "true" / "false".
+            if (!res.ok || String(body.success) !== "true") {
+              throw new Error(body.message || "HTTP " + res.status);
+            }
+          });
+        })
+        .then(function () {
+          form.reset();
+          showStatus("sent");
+        })
+        .catch(function (err) {
+          console.error("Formulario de contacto:", err);
+          showStatus("send_error"); // el texto escrito se conserva
+        })
+        .then(function () {
+          clearTimeout(timer);
+          sending = false;
+          button.disabled = false;
+          setText(button, "send_btn");
+        });
+    });
+  }
+
+  document.querySelectorAll('form[action^="' + HOST + '"]').forEach(setup);
+})();

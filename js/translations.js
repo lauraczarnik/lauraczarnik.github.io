@@ -38,7 +38,10 @@ window.SITE_I18N = {
       title: "Contacto",
       email_placeholder: "Tu correo...",
       message_placeholder: "Tu mensaje...",
-      send_btn: "Enviar"
+      send_btn: "Enviar",
+      sending: "Enviando...",
+      sent: "¡Mensaje enviado! Gracias por escribirme.",
+      send_error: "No se ha podido enviar el mensaje. Inténtalo de nuevo en unos minutos."
     },
     index: {
       hero_kicker: "ACTRIZ",
@@ -121,7 +124,10 @@ window.SITE_I18N = {
       title: "Contact",
       email_placeholder: "Your email...",
       message_placeholder: "Your message...",
-      send_btn: "Send"
+      send_btn: "Send",
+      sending: "Sending...",
+      sent: "Message sent! Thank you for getting in touch.",
+      send_error: "Your message could not be sent. Please try again in a few minutes."
     },
     index: {
       hero_kicker: "ACTRESS",
@@ -204,7 +210,10 @@ window.SITE_I18N = {
       title: "Kontakt",
       email_placeholder: "Twój e-mail...",
       message_placeholder: "Twoja wiadomość...",
-      send_btn: "Wyślij"
+      send_btn: "Wyślij",
+      sending: "Wysyłanie...",
+      sent: "Wiadomość wysłana! Dziękuję za kontakt.",
+      send_error: "Nie udało się wysłać wiadomości. Spróbuj ponownie za kilka minut."
     },
     index: {
       hero_kicker: "AKTORKA",
