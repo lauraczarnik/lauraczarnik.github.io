@@ -402,6 +402,7 @@ margin-right: 7px;
         display: none !important;
     }
     
+    .slider-content h1,
     .slider-content h2 {
     font-size: 60px;
 }
@@ -1673,6 +1674,7 @@ border-bottom: none;
     display: none;
 }
     
+.slider-content h1,
 .slider-content h2 {
 	font-size: 60px;
     letter-spacing: 0;
@@ -2101,6 +2103,7 @@ margin-top: 0;
     .portfolio-active .slick-next {
     left: 79.5%;
 }
+.slider-content h1,
 .slider-content h2 {
 	font-size: 60px;
 }

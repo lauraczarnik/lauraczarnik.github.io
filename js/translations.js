@@ -22,16 +22,16 @@ window.SITE_I18N = {
       sigueme: "Sígueme"
     },
     meta: {
-      index_title: "LAURA CZARNIK actriz polaca nacida en Madrid",
-      index_desc: "Página web de Laura Czarnik, actriz polaca residente en Madrid, con experiencia en publicidad, cortos y videoclips. Conoce sus proyectos, formación, CV, book de fotos, videobook y contacto.",
-      about_title: "LAURA CZARNIK ACTRIZ ABOUT ME",
-      about_desc: "Página web de Laura Czarnik, actriz polaca residente en Madrid, con experiencia en publicidad, cortos y videoclips. Conoce sus proyectos, formación, CV, book de fotos, videobook y contacto.",
-      book_title: "LAURA CZARNIK ACTRIZ BOOK",
-      book_desc: "Página web de Laura Czarnik, actriz polaca residente en Madrid, con experiencia en publicidad, cortos y videoclips. Conoce su book actoral.",
-      portfolio_title: "LAURA CZARNIK ACTRIZ PORTFOLIO",
-      portfolio_desc: "Página web de Laura Czarnik, actriz polaca residente en Madrid, con experiencia en publicidad, cortos y videoclips. Conoce las mejores escenas de Laura Czarnik.",
-      contact_title: "LAURA CZARNIK ACTRIZ CONTACTO",
-      contact_desc: "Página web de Laura Czarnik, actriz polaca residente en Madrid, con experiencia en publicidad, cortos y videoclips. Contactar con Laura Czarnik."
+      index_title: "Laura Czarnik | Actriz polaca en Madrid",
+      index_desc: "Laura Czarnik, actriz polaca criada en Madrid. Interpretación en cine, cortometrajes y videoclips. Español, inglés y polaco. Mira su videobook, book y CV.",
+      about_title: "Sobre mí | Laura Czarnik, actriz en Madrid",
+      about_desc: "Conoce a Laura Czarnik: actriz trilingüe formada en Central de Cine y Work in Progress, con trabajos en cortometrajes premiados y videoclips. Descarga su CV.",
+      book_title: "Book de fotos | Laura Czarnik, actriz",
+      book_desc: "Book de la actriz Laura Czarnik: retratos actorales, fotos de gimnasia rítmica y danza, y fotogramas de sus trabajos.",
+      portfolio_title: "Videobook y escenas | Laura Czarnik, actriz",
+      portfolio_desc: "Videobook de la actriz Laura Czarnik y escenas de drama, thriller, época y en polaco, además de vídeos de baile y lucha escénica.",
+      contact_title: "Contacto | Laura Czarnik, actriz en Madrid",
+      contact_desc: "Contacta con la actriz Laura Czarnik para castings, cine, series, publicidad y videoclips. Reside en Madrid y habla español, inglés y polaco."
     },
     contact: {
       breadcrumb_kicker: "CONTACTO",
@@ -47,9 +47,10 @@ window.SITE_I18N = {
       hero_kicker: "ACTRIZ",
       videobook_btn: "VIDEOBOOK",
       about_kicker: "Sobre mí",
-      about_bio: `Soy Laura Czarnik, actriz polaca criada en Madrid. Hablo español, inglés y polaco, y donde más cómoda me siento es en el drama.
-                  <br><br>Mi primer cortometraje, "Gracias por nada", ha recorrido festivales de varios países y ha ganado, entre otros, el Premio del Jurado en el Festival La Raíz y el premio a Mejor Actor Protagonista en los Premis Cinema Costa Brava.
-                  <br><br>Practiqué gimnasia rítmica durante 8 años y me formé en danza, y también en lucha escénica y manejo de armas.`,
+      about_bio: `Soy polaca, pero he crecido en Madrid, así que vivo entre dos culturas y tres idiomas: español, inglés y polaco.
+                  <br><br>Me interesan los personajes que esconden algo, esos que dicen una cosa y están pensando otra. Por eso donde más disfruto es en el drama, aunque últimamente le estoy cogiendo el gusto a la comedia.
+                  <br><br>Hice gimnasia rítmica durante ocho años y me formé en distintos estilos de baile. Actualmente hago heels, así que si un papel me pide bailar o pelear, mejor todavía.
+                  <br><br>Mi primer corto, "Gracias por nada", ha ganado premios en España, Nueva York, Kioto e Italia. No está mal para empezar.`,
       book_kicker: "BOOK",
       videobook_kicker: "INTERPRETACIÓN"
     },
@@ -60,7 +61,7 @@ window.SITE_I18N = {
              <br><br>Me atraen los personajes que no son lo que parecen: los que esconden cosas, tienen un trasfondo emocional y mucho mundo interior. Me gusta trabajar lo que piensan y lo que callan. Ahora mismo estoy explorando también mi faceta cómica y lo estoy disfrutando mucho.
              <br><br>Practiqué gimnasia rítmica durante 8 años y me formé en danza en varios estilos, así que me siento muy cómoda con lo físico. Además, hice un curso de manejo de armas y lucha escénica que me encantaría poner en práctica en producciones de acción.
              <br><br>Me he formado en Central de Cine y Work in Progress. He protagonizado los videoclips "Tu nene" (Dasoul) y "Boomerang" (Adexe y Nau), y he participado en los cortometrajes "Sueño Roto", "Mirage" y "El Conticinio".
-             <br><br>Mi primer cortometraje, "Gracias por nada", ha tenido un recorrido de festivales que no es habitual en un debut. Sus directores ganaron el premio a Mejores Directores Emergentes en Nueva York (NYCIFIF), y el corto ha recibido también el Premio del Jurado en el Festival La Raíz, Mejor Actor Protagonista en los Premis Cinema Costa Brava y premios en Kioto y en Chivasso (Italia), además de selección oficial en Festimatge, Rodinia y el FFICAB de Albacete, entre otros.`
+             <br><br>Mi primer cortometraje, "Gracias por nada", ha tenido un recorrido de festivales que no es habitual en un debut. Sus directores ganaron el premio a Mejores Directores Emergentes en Nueva York (NYCIFIF), también ha recibido el Premio del Jurado en Arte en Corto, Mejor Actor Protagonista en los Premis Cinema Costa Brava y premios en Kioto y en Chivasso (Italia), además de selección oficial en Festimatge, Rodinia y el FFICAB de Albacete, entre otros.`
     },
     book: {
       filter_todo: "TODO",
@@ -108,16 +109,16 @@ window.SITE_I18N = {
       sigueme: "Follow me"
     },
     meta: {
-      index_title: "LAURA CZARNIK - Polish actress born in Madrid",
-      index_desc: "Website of Laura Czarnik, a Polish actress based in Madrid with experience in commercials, short films and music videos. Discover her projects, training, CV, photo book, videobook and contact info.",
-      about_title: "LAURA CZARNIK ACTRESS - ABOUT ME",
-      about_desc: "Website of Laura Czarnik, a Polish actress based in Madrid with experience in commercials, short films and music videos. Discover her projects, training, CV, photo book, videobook and contact info.",
-      book_title: "LAURA CZARNIK ACTRESS - BOOK",
-      book_desc: "Website of Laura Czarnik, a Polish actress based in Madrid with experience in commercials, short films and music videos. Discover her acting book.",
-      portfolio_title: "LAURA CZARNIK ACTRESS - PORTFOLIO",
-      portfolio_desc: "Website of Laura Czarnik, a Polish actress based in Madrid with experience in commercials, short films and music videos. Discover Laura Czarnik's best scenes.",
-      contact_title: "LAURA CZARNIK ACTRESS - CONTACT",
-      contact_desc: "Website of Laura Czarnik, a Polish actress based in Madrid with experience in commercials, short films and music videos. Get in touch with Laura Czarnik."
+      index_title: "Laura Czarnik | Polish actress in Madrid",
+      index_desc: "Laura Czarnik, a Polish actress raised in Madrid. Film, short films and music videos. Spanish, English and Polish. Watch her videobook and see her photos and CV.",
+      about_title: "About me | Laura Czarnik, actress in Madrid",
+      about_desc: "Meet Laura Czarnik: a trilingual actress trained at Central de Cine and Work in Progress, with award-winning short films and music videos. Download her CV.",
+      book_title: "Photo book | Laura Czarnik, actress",
+      book_desc: "Photo book of actress Laura Czarnik: acting portraits, rhythmic gymnastics and dance photos, and stills from her work.",
+      portfolio_title: "Videobook and scenes | Laura Czarnik, actress",
+      portfolio_desc: "Videobook of actress Laura Czarnik, with drama, thriller, period and Polish-language scenes, plus dance and stage combat videos.",
+      contact_title: "Contact | Laura Czarnik, actress in Madrid",
+      contact_desc: "Contact actress Laura Czarnik for castings, film, series, commercials and music videos. Based in Madrid, she speaks Spanish, English and Polish."
     },
     contact: {
       breadcrumb_kicker: "CONTACT",
@@ -133,9 +134,10 @@ window.SITE_I18N = {
       hero_kicker: "ACTRESS",
       videobook_btn: "VIDEOBOOK",
       about_kicker: "About Me",
-      about_bio: `I'm Laura Czarnik, a Polish actress raised in Madrid. I speak Spanish, English and Polish, and I feel most at home in drama.
-                  <br><br>My first short film, "Gracias por nada", has toured festivals in several countries and has won, among others, the Jury Prize at the La Raíz Festival and Best Leading Actor at the Premis Cinema Costa Brava.
-                  <br><br>I practiced rhythmic gymnastics for 8 years and trained in dance, as well as in stage combat and weapons handling.`,
+      about_bio: `I'm Polish, but I grew up in Madrid, so I live between two cultures and three languages: Spanish, English and Polish.
+                  <br><br>I'm interested in characters with something to hide, the ones who say one thing while thinking another. That's why I enjoy drama the most, although lately I've been getting a taste for comedy.
+                  <br><br>I did rhythmic gymnastics for eight years and trained in different dance styles. These days I dance heels, so if a role asks me to dance or fight, even better.
+                  <br><br>My first short film, "Gracias por nada", has won awards in Spain, New York, Kyoto and Italy. Not a bad way to start.`,
       book_kicker: "BOOK",
       videobook_kicker: "ACTING"
     },
@@ -194,16 +196,16 @@ window.SITE_I18N = {
       sigueme: "Obserwuj mnie"
     },
     meta: {
-      index_title: "LAURA CZARNIK – polska aktorka urodzona w Madrycie",
-      index_desc: "Strona Laury Czarnik, polskiej aktorki mieszkającej w Madrycie, z doświadczeniem w reklamach, krótkich metrażach i teledyskach. Poznaj jej projekty, wykształcenie, CV, book zdjęciowy, videobook i dane kontaktowe.",
-      about_title: "LAURA CZARNIK AKTORKA – O MNIE",
-      about_desc: "Strona Laury Czarnik, polskiej aktorki mieszkającej w Madrycie, z doświadczeniem w reklamach, krótkich metrażach i teledyskach. Poznaj jej projekty, wykształcenie, CV, book zdjęciowy, videobook i dane kontaktowe.",
-      book_title: "LAURA CZARNIK AKTORKA – BOOK",
-      book_desc: "Strona Laury Czarnik, polskiej aktorki mieszkającej w Madrycie, z doświadczeniem w reklamach, krótkich metrażach i teledyskach. Poznaj jej book aktorski.",
-      portfolio_title: "LAURA CZARNIK AKTORKA – PORTFOLIO",
-      portfolio_desc: "Strona Laury Czarnik, polskiej aktorki mieszkającej w Madrycie, z doświadczeniem w reklamach, krótkich metrażach i teledyskach. Poznaj najlepsze sceny Laury Czarnik.",
-      contact_title: "LAURA CZARNIK AKTORKA – KONTAKT",
-      contact_desc: "Strona Laury Czarnik, polskiej aktorki mieszkającej w Madrycie, z doświadczeniem w reklamach, krótkich metrażach i teledyskach. Skontaktuj się z Laurą Czarnik."
+      index_title: "Laura Czarnik | Polska aktorka w Madrycie",
+      index_desc: "Laura Czarnik, polska aktorka wychowana w Madrycie. Film, krótkie metraże i teledyski. Hiszpański, angielski i polski. Zobacz videobook, zdjęcia i CV.",
+      about_title: "O mnie | Laura Czarnik, aktorka w Madrycie",
+      about_desc: "Poznaj Laurę Czarnik: trójjęzyczną aktorkę po szkołach Central de Cine i Work in Progress, znaną z nagradzanych filmów krótkometrażowych i teledysków.",
+      book_title: "Zdjęcia | Laura Czarnik, aktorka",
+      book_desc: "Book aktorki Laury Czarnik: portrety aktorskie, zdjęcia z gimnastyki artystycznej i tańca oraz kadry z jej prac.",
+      portfolio_title: "Videobook i sceny | Laura Czarnik, aktorka",
+      portfolio_desc: "Videobook aktorki Laury Czarnik oraz sceny dramatyczne, kostiumowe, z thrillera i po polsku, a także nagrania tańca i walki scenicznej.",
+      contact_title: "Kontakt | Laura Czarnik, aktorka w Madrycie",
+      contact_desc: "Skontaktuj się z aktorką Laurą Czarnik w sprawie castingów, filmów, seriali, reklam i teledysków. Mieszka w Madrycie, mówi po hiszpańsku, angielsku i polsku."
     },
     contact: {
       breadcrumb_kicker: "KONTAKT",
@@ -219,9 +221,10 @@ window.SITE_I18N = {
       hero_kicker: "AKTORKA",
       videobook_btn: "VIDEOBOOK",
       about_kicker: "O mnie",
-      about_bio: `Jestem Laura Czarnik, polska aktorka wychowana w Madrycie. Mówię po hiszpańsku, angielsku i polsku, a najlepiej czuję się w dramacie.
-                  <br><br>Mój pierwszy film krótkometrażowy, „Gracias por nada”, przeszedł drogę przez festiwale w wielu krajach i zdobył między innymi Nagrodę Jury na festiwalu La Raíz oraz nagrodę dla najlepszego aktora pierwszoplanowego na Premis Cinema Costa Brava.
-                  <br><br>Przez 8 lat uprawiałam gimnastykę artystyczną i uczyłam się tańca, a także walki scenicznej i posługiwania się bronią.`,
+      about_bio: `Jestem Polką, ale dorastałam w Madrycie, więc żyję między dwiema kulturami i trzema językami: hiszpańskim, angielskim i polskim.
+                  <br><br>Interesują mnie postacie, które coś ukrywają: mówią jedno, a myślą drugie. Dlatego najlepiej czuję się w dramacie, choć ostatnio coraz bardziej wciąga mnie komedia.
+                  <br><br>Przez osiem lat trenowałam gimnastykę artystyczną i uczyłam się różnych stylów tańca. Obecnie tańczę heels, więc jeśli rola wymaga tańca albo walki, tym lepiej.
+                  <br><br>Mój pierwszy film krótkometrażowy, „Gracias por nada”, zdobył nagrody w Hiszpanii, Nowym Jorku, Kioto i we Włoszech. Całkiem niezły początek.`,
       book_kicker: "BOOK",
       videobook_kicker: "AKTORSTWO"
     },
