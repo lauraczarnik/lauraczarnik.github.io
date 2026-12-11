@@ -17,8 +17,6 @@ window.SITE_I18N = {
       conocimientos: "Conocimientos básicos: Lucha escénica y manejo de armas"
     },
     footer: {
-      // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
-      representante: "Representante",
       sigueme: "Sígueme",
       privacidad: "Política de privacidad",
       aviso: "Aviso legal",
@@ -112,8 +110,6 @@ window.SITE_I18N = {
       conocimientos: "Basic knowledge: Stage combat and weapons handling"
     },
     footer: {
-      // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
-      representante: "Representation",
       sigueme: "Follow me",
       privacidad: "Privacy policy",
       aviso: "Legal notice",
@@ -245,8 +241,6 @@ window.SITE_I18N = {
       conocimientos: "Podstawowa wiedza: walka sceniczna i posługiwanie się bronią"
     },
     footer: {
-      // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
-      representante: "Reprezentacja",
       sigueme: "Obserwuj mnie",
       privacidad: "Polityka prywatności",
       aviso: "Nota prawna",
