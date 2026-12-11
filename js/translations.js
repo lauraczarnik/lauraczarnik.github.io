@@ -49,8 +49,7 @@ window.SITE_I18N = {
       send_btn: "Enviar",
       sending: "Enviando...",
       sent: "¡Mensaje enviado! Gracias por escribirme.",
-      send_error: "No se ha podido enviar el mensaje. Puede contactarme a través del correo",
-      privacy_note: 'Solo usaré tus datos para responderte. <a style="color: #131819; text-decoration: underline;" href="privacidad.html">Política de privacidad</a>'
+      send_error: "No se ha podido enviar el mensaje. Puede contactarme a través del correo"
     },
     index: {
       hero_kicker: "ACTRIZ",
@@ -183,8 +182,7 @@ window.SITE_I18N = {
       send_btn: "Send",
       sending: "Sending...",
       sent: "Message sent! Thank you for getting in touch.",
-      send_error: "Your message could not be sent. You can contact me by email at",
-      privacy_note: 'I\'ll only use your details to reply to you. <a style="color: #131819; text-decoration: underline;" href="privacidad.html">Privacy policy</a>'
+      send_error: "Your message could not be sent. You can contact me by email at"
     },
     index: {
       hero_kicker: "ACTRESS",
@@ -317,8 +315,7 @@ window.SITE_I18N = {
       send_btn: "Wyślij",
       sending: "Wysyłanie...",
       sent: "Wiadomość wysłana! Dziękuję za kontakt.",
-      send_error: "Nie udało się wysłać wiadomości. Można się ze mną skontaktować, pisząc na adres",
-      privacy_note: 'Użyję Twoich danych tylko po to, żeby odpowiedzieć. <a style="color: #131819; text-decoration: underline;" href="privacidad.html">Polityka prywatności</a>'
+      send_error: "Nie udało się wysłać wiadomości. Można się ze mną skontaktować, pisząc na adres"
     },
     index: {
       hero_kicker: "AKTORKA",
