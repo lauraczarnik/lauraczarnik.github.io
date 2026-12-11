@@ -19,7 +19,11 @@ window.SITE_I18N = {
     footer: {
       // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
       representante: "Representante",
-      sigueme: "Sígueme"
+      sigueme: "Sígueme",
+      privacidad: "Política de privacidad",
+      aviso: "Aviso legal",
+      copyright: "© 2026 Laura Czarnik. Todos los derechos reservados.",
+      autoria: "Diseño y desarrollo web: Laura Czarnik"
     },
     meta: {
       index_title: "Laura Czarnik | Actriz polaca y trilingüe en Madrid",
@@ -31,7 +35,11 @@ window.SITE_I18N = {
       portfolio_title: "Videobook y escenas de Laura Czarnik | Actriz en Madrid",
       portfolio_desc: "Videobook de la actriz Laura Czarnik y escenas de drama, thriller, época y en polaco, además de vídeos de baile y lucha escénica.",
       contact_title: "Contacto y castings | Laura Czarnik, actriz en Madrid",
-      contact_desc: "Contacta con la actriz Laura Czarnik para castings, cine, series, publicidad y videoclips. Reside en Madrid y habla español, inglés y polaco."
+      contact_desc: "Contacta con la actriz Laura Czarnik para castings, cine, series, publicidad y videoclips. Reside en Madrid y habla español, inglés y polaco.",
+      privacidad_title: "Política de privacidad | Laura Czarnik",
+      privacidad_desc: "Qué datos recoge la web de la actriz Laura Czarnik a través del formulario de contacto, para qué se usan y cómo pedir que se borren.",
+      "aviso-legal_title": "Aviso legal y derechos de autor | Laura Czarnik",
+      "aviso-legal_desc": "Titular de la web de la actriz Laura Czarnik, derechos de autor y condiciones para usar sus textos, fotos y vídeos."
     },
     contact: {
       breadcrumb_kicker: "CONTACTO",
@@ -41,7 +49,8 @@ window.SITE_I18N = {
       send_btn: "Enviar",
       sending: "Enviando...",
       sent: "¡Mensaje enviado! Gracias por escribirme.",
-      send_error: "No se ha podido enviar el mensaje. Puede contactarme a través del correo"
+      send_error: "No se ha podido enviar el mensaje. Puede contactarme a través del correo",
+      privacy_note: 'Solo usaré tus datos para responderte. <a style="color: #131819; text-decoration: underline;" href="privacidad.html">Política de privacidad</a>'
     },
     index: {
       hero_kicker: "ACTRIZ",
@@ -106,7 +115,11 @@ window.SITE_I18N = {
     footer: {
       // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
       representante: "Representation",
-      sigueme: "Follow me"
+      sigueme: "Follow me",
+      privacidad: "Privacy policy",
+      aviso: "Legal notice",
+      copyright: "© 2026 Laura Czarnik. All rights reserved.",
+      autoria: "Web design and development: Laura Czarnik"
     },
     meta: {
       index_title: "Laura Czarnik | Trilingual Polish actress in Madrid",
@@ -118,7 +131,49 @@ window.SITE_I18N = {
       portfolio_title: "Laura Czarnik's videobook and scenes | Actress in Madrid",
       portfolio_desc: "Videobook of actress Laura Czarnik, with drama, thriller, period and Polish-language scenes, plus dance and stage combat videos.",
       contact_title: "Contact and castings | Laura Czarnik, actress in Madrid",
-      contact_desc: "Contact actress Laura Czarnik for castings, film, series, commercials and music videos. Based in Madrid, she speaks Spanish, English and Polish."
+      contact_desc: "Contact actress Laura Czarnik for castings, film, series, commercials and music videos. Based in Madrid, she speaks Spanish, English and Polish.",
+      privacidad_title: "Privacy policy | Laura Czarnik",
+      privacidad_desc: "What data actress Laura Czarnik's website collects through the contact form, what it is used for and how to ask for it to be deleted.",
+      "aviso-legal_title": "Legal notice and copyright | Laura Czarnik",
+      "aviso-legal_desc": "Owner of actress Laura Czarnik's website, copyright, and conditions for using its texts, photos and videos."
+    },
+    aviso: {
+      kicker: "Legal notice",
+      body: `
+<h2>Website owner</h2>
+<p>This website belongs to Laura Szmigielska, an actress known professionally as Laura Czarnik, based in Madrid (Spain). I also designed and developed it. You can write to me at lauraszmigielska.actriz@gmail.com.</p>
+<h2>Copyright</h2>
+<p>© 2026 Laura Czarnik. All rights reserved.</p><p>The texts on this website and any other content I have created belong to me. The photographs, videos, music and excerpts from audiovisual works belong to their authors, production companies or rights holders, and are shown here to present my work as an actress.</p><p>Third-party code and resources, such as fonts, icons and libraries, keep their own licences.</p>
+<h2>What you can and can't do</h2>
+<p>You can link to this website, share it and download the CV to consider me for a project.</p><p>Without prior written permission, you may not copy, modify, publish or commercially use my texts, my image or my videos, or use them to create images, voices or videos that imitate me. Uses permitted by law are not affected.</p>
+<h2>If you want to use any content</h2>
+<p>For press, castings or festivals, write to me and I'll tell you what material you can use and who to credit. If you are the author of any content and would like me to add your name or remove it, please write to me too.</p>
+<h2>Links to other websites</h2>
+<p>This website links to services such as YouTube, Instagram and IMDb. I don't control their content or their terms.</p>
+<h2>Last updated</h2>
+<p>December 2026.</p>
+`
+    },
+    privacidad: {
+      kicker: "Privacy",
+      body: `
+<h2>Who is responsible for your data</h2>
+<p>Laura Szmigielska, an actress known professionally as Laura Czarnik, based in Madrid (Spain). If you have any questions about your data, write to me at lauraszmigielska.actriz@gmail.com.</p>
+<h2>What data I collect and why</h2>
+<p>Only what you send me through the contact form: your email address and whatever you write in the message. It reaches me as a normal email, just as if you had written to me directly. I only use it to reply: I don't build databases, send advertising, sell the data or make automated decisions with it.</p>
+<h2>Why I can use it</h2>
+<p>Because you give it to me when you write. You can change your mind at any time and ask me to delete it.</p>
+<h2>How long I keep it</h2>
+<p>Your message stays in my email for as long as we need it for our conversation or to work together. If you want me to delete it sooner, tell me and I will.</p>
+<h2>Who else is involved</h2>
+<p>I use these services to run the website and the form:</p><ul><li><a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a>: receives the form and forwards it to me by email.</li><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>: my email is on Gmail, the videos are on YouTube, and some of the site's fonts come from Google Fonts.</li><li><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Pages</a>: hosts the website.</li><li>unpkg: serves some of the icons.</li></ul><p>When the website loads, these services may receive technical data such as your IP address. Some may process it outside the European Union, for example in the United States, under their own privacy policies.</p>
+<h2>Cookies</h2>
+<p>This website doesn't use its own cookies, advertising or analytics. Videos are shown using YouTube's privacy-enhanced mode; if you play them, YouTube may store information on your device.</p>
+<h2>Your rights</h2>
+<p>You can ask me to show you your data, correct it, delete it, restrict its use, stop using it or send you a copy. Just write to me at lauraszmigielska.actriz@gmail.com. If you think I haven't handled your data properly, you can complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">aepd.es</a>) or to the authority in your own EU country.</p>
+<h2>Last updated</h2>
+<p>December 2026.</p>
+`
     },
     contact: {
       breadcrumb_kicker: "CONTACT",
@@ -128,7 +183,8 @@ window.SITE_I18N = {
       send_btn: "Send",
       sending: "Sending...",
       sent: "Message sent! Thank you for getting in touch.",
-      send_error: "Your message could not be sent. You can contact me by email at"
+      send_error: "Your message could not be sent. You can contact me by email at",
+      privacy_note: 'I\'ll only use your details to reply to you. <a style="color: #131819; text-decoration: underline;" href="privacidad.html">Privacy policy</a>'
     },
     index: {
       hero_kicker: "ACTRESS",
@@ -193,7 +249,11 @@ window.SITE_I18N = {
     footer: {
       // "representante" se mantiene por si retomas la representación (el bloque HTML está comentado en el footer)
       representante: "Reprezentacja",
-      sigueme: "Obserwuj mnie"
+      sigueme: "Obserwuj mnie",
+      privacidad: "Polityka prywatności",
+      aviso: "Nota prawna",
+      copyright: "© 2026 Laura Czarnik. Wszelkie prawa zastrzeżone.",
+      autoria: "Projekt i wykonanie strony: Laura Czarnik"
     },
     meta: {
       index_title: "Laura Czarnik | Trójjęzyczna polska aktorka w Madrycie",
@@ -205,7 +265,49 @@ window.SITE_I18N = {
       portfolio_title: "Videobook i sceny Laury Czarnik | Aktorka w Madrycie",
       portfolio_desc: "Videobook aktorki Laury Czarnik oraz sceny dramatyczne, kostiumowe, z thrillera i po polsku, a także nagrania tańca i walki scenicznej.",
       contact_title: "Kontakt i castingi | Laura Czarnik, aktorka w Madrycie",
-      contact_desc: "Skontaktuj się z aktorką Laurą Czarnik w sprawie castingów, filmów, seriali, reklam i teledysków. Mieszka w Madrycie, mówi po hiszpańsku, angielsku i polsku."
+      contact_desc: "Skontaktuj się z aktorką Laurą Czarnik w sprawie castingów, filmów, seriali, reklam i teledysków. Mieszka w Madrycie, mówi po hiszpańsku, angielsku i polsku.",
+      privacidad_title: "Polityka prywatności | Laura Czarnik",
+      privacidad_desc: "Jakie dane zbiera strona aktorki Laury Czarnik przez formularz kontaktowy, do czego służą i jak poprosić o ich usunięcie.",
+      "aviso-legal_title": "Nota prawna i prawa autorskie | Laura Czarnik",
+      "aviso-legal_desc": "Właścicielka strony aktorki Laury Czarnik, prawa autorskie oraz zasady korzystania z tekstów, zdjęć i filmów."
+    },
+    aviso: {
+      kicker: "Nota prawna",
+      body: `
+<h2>Właścicielka strony</h2>
+<p>Ta strona należy do Laury Szmigielskiej, aktorki występującej jako Laura Czarnik, mieszkającej w Madrycie (Hiszpania). Sama ją też zaprojektowałam i wykonałam. Możesz napisać do mnie na adres lauraszmigielska.actriz@gmail.com.</p>
+<h2>Prawa autorskie</h2>
+<p>© 2026 Laura Czarnik. Wszelkie prawa zastrzeżone.</p><p>Teksty na tej stronie i inne stworzone przeze mnie treści należą do mnie. Zdjęcia, filmy, muzyka i fragmenty utworów audiowizualnych należą do ich autorów, producentów lub właścicieli praw i są tu pokazane, aby przedstawić moją pracę aktorską.</p><p>Kod i zasoby innych podmiotów, takie jak czcionki, ikony i biblioteki, zachowują własne licencje.</p>
+<h2>Co wolno, a czego nie</h2>
+<p>Możesz linkować do tej strony, udostępniać ją i pobrać CV, aby rozważyć mój udział w projekcie.</p><p>Bez uprzedniej pisemnej zgody nie wolno kopiować, zmieniać, publikować ani wykorzystywać komercyjnie moich tekstów, wizerunku ani filmów, ani używać ich do tworzenia obrazów, głosów lub filmów, które mnie naśladują. Nie dotyczy to użycia dozwolonego przez prawo.</p>
+<h2>Jeśli chcesz wykorzystać jakieś treści</h2>
+<p>W sprawach prasowych, castingowych lub festiwalowych napisz do mnie, a powiem, z jakich materiałów możesz skorzystać i kogo należy podać jako autora. Napisz również, jeśli jesteś autorem którejś z treści i chcesz, żebym dodała Twoje nazwisko lub ją usunęła.</p>
+<h2>Linki do innych stron</h2>
+<p>Ta strona zawiera linki do serwisów takich jak YouTube, Instagram i IMDb. Nie mam wpływu na ich treść ani warunki.</p>
+<h2>Ostatnia aktualizacja</h2>
+<p>Grudzień 2026.</p>
+`
+    },
+    privacidad: {
+      kicker: "Prywatność",
+      body: `
+<h2>Kto odpowiada za Twoje dane</h2>
+<p>Laura Szmigielska, aktorka występująca jako Laura Czarnik, mieszkająca w Madrycie (Hiszpania). W sprawach dotyczących Twoich danych napisz do mnie na adres lauraszmigielska.actriz@gmail.com.</p>
+<h2>Jakie dane zbieram i po co</h2>
+<p>Tylko te, które wysyłasz w formularzu kontaktowym: Twój adres e-mail i treść wiadomości. Wiadomość trafia do mnie jak zwykły e-mail, tak jakby była wysłana bezpośrednio. Używam jej tylko po to, żeby odpowiedzieć: nie tworzę baz danych, nie wysyłam reklam, nie sprzedaję danych i nie podejmuję na ich podstawie zautomatyzowanych decyzji.</p>
+<h2>Dlaczego mogę ich używać</h2>
+<p>Ponieważ przekazujesz mi je, kiedy do mnie piszesz. W każdej chwili możesz zmienić zdanie i poprosić o ich usunięcie.</p>
+<h2>Jak długo je przechowuję</h2>
+<p>Wiadomość pozostaje w mojej poczcie tak długo, jak jest potrzebna do rozmowy lub współpracy. Jeśli chcesz, żebym usunęła ją wcześniej, napisz do mnie, a to zrobię.</p>
+<h2>Kto jeszcze bierze w tym udział</h2>
+<p>Do działania strony i formularza używam tych usług:</p><ul><li><a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a>: odbiera formularz i przesyła mi go e-mailem.</li><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>: moja poczta jest w Gmailu, filmy są na YouTube, a część czcionek pochodzi z Google Fonts.</li><li><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Pages</a>: hostuje stronę.</li><li>unpkg: dostarcza część ikon.</li></ul><p>Podczas ładowania strony usługi te mogą otrzymywać dane techniczne, takie jak Twój adres IP. Niektóre mogą przetwarzać je poza Unią Europejską, na przykład w Stanach Zjednoczonych, zgodnie z własnymi politykami prywatności.</p>
+<h2>Pliki cookie</h2>
+<p>Ta strona nie używa własnych plików cookie, reklam ani narzędzi statystycznych. Filmy są wyświetlane w trybie rozszerzonej ochrony prywatności YouTube; jeśli je odtworzysz, YouTube może zapisać informacje na Twoim urządzeniu.</p>
+<h2>Twoje prawa</h2>
+<p>Możesz poprosić mnie o dostęp do swoich danych, ich poprawienie, usunięcie, ograniczenie przetwarzania lub kopię, a także sprzeciwić się ich używaniu. Wystarczy napisać na adres lauraszmigielska.actriz@gmail.com. Jeśli uważasz, że Twoje dane zostały potraktowane niewłaściwie, możesz złożyć skargę do hiszpańskiego organu ochrony danych (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">aepd.es</a>) lub do organu w swoim kraju UE, w Polsce do UODO.</p>
+<h2>Ostatnia aktualizacja</h2>
+<p>Grudzień 2026.</p>
+`
     },
     contact: {
       breadcrumb_kicker: "KONTAKT",
@@ -215,7 +317,8 @@ window.SITE_I18N = {
       send_btn: "Wyślij",
       sending: "Wysyłanie...",
       sent: "Wiadomość wysłana! Dziękuję za kontakt.",
-      send_error: "Nie udało się wysłać wiadomości. Można się ze mną skontaktować, pisząc na adres"
+      send_error: "Nie udało się wysłać wiadomości. Można się ze mną skontaktować, pisząc na adres",
+      privacy_note: 'Użyję Twoich danych tylko po to, żeby odpowiedzieć. <a style="color: #131819; text-decoration: underline;" href="privacidad.html">Polityka prywatności</a>'
     },
     index: {
       hero_kicker: "AKTORKA",

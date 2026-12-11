@@ -1966,7 +1966,7 @@ section:hover .section-title h2::before{width: 100px;}
 	left: 83%;
 }
 .about-content3 li::before {
-    font-family: "Font Awesome 5 Pro";
+    font-family: "Font Awesome 5 Free";
     content: "";
     margin-right: 10px;
     color: #cc866c;
@@ -2098,7 +2098,7 @@ padding: 25px;
     margin-bottom: 25px;
 }
 .services-two ul li::before {
-   font-family: "Font Awesome 5 Pro";
+   font-family: "Font Awesome 5 Free";
     content: "ï€Œ";
    margin-right: 10px;
 color: #000;
@@ -2158,7 +2158,7 @@ padding: 25px;
     margin-bottom: 25px;
 }
 .services-three ul li::before {
-   font-family: "Font Awesome 5 Pro";
+   font-family: "Font Awesome 5 Free";
     content: "ï€Œ";
    margin-right: 10px;
 color: #000;
@@ -2472,7 +2472,7 @@ transform: scale(1.08);
     color: #000;
 }
 .services-box-04 .services-content-02 li::before {
-    font-family: "Font Awesome 5 Pro";
+    font-family: "Font Awesome 5 Free";
     content: "ï€Œ";
     margin-right: 10px;
     color: #000;
@@ -3947,7 +3947,7 @@ content: "";
 top: 7px;
 right: 18px;
 font-size: 16px;
-font-family: "Font Awesome 5 Pro";
+font-family: "Font Awesome 5 Free";
 font-weight: 600;
 text-align: center;
 line-height: 40px;
@@ -4499,13 +4499,13 @@ border: 10px solid #eee;
 }
 .pricing-body li::before {
     content: "";
-    font-family: "Font Awesome 5 Pro";
+    font-family: "Font Awesome 5 Free";
     margin-right: 10px;
     color: #cc866c;
 }
 .pricing-body li::after {
     content: "";
-    font-family: "Font Awesome 5 Pro";
+    font-family: "Font Awesome 5 Free";
     color: #0b57e3;
     margin-right: 10px;
     float: right;
@@ -4658,7 +4658,7 @@ color: #000;
 .contact-field.c-name::after{content: "\f007";}
 .contact-field::after {
 	position: absolute;
-	font-family: "Font Awesome 5 Pro";
+	font-family: "Font Awesome 5 Free";
 	display: inline-block;
 	font-size: 14px;
 	text-align: center;
@@ -7074,51 +7074,6 @@ p.checkout-coupon input[type="text"] {
 }
 
 /* 24. Login */
-.zcube-login {
-  padding: 90px;
-  border: 2px solid #eaedff;
-}
-
-@media only screen and (min-width: 992px) and (max-width: 1200px) {
-  .zcube-login {
-    padding: 50px;
-  }
-}
-
-@media only screen and (min-width: 768px) and (max-width: 991px) {
-  .zcube-login {
-    padding: 40px;
-  }
-}
-
-@media (max-width: 767px) {
-  .zcube-login {
-    padding: 30px;
-  }
-}
-
-.zcube-login h3 {
-  font-size: 30px;
-}
-
-.zcube-login input {
-  width: 100%;
-  height: 60px;
-  border: 2px solid #eaedff;
-  color: #6f7172;
-  padding: 0 20px;
-  margin-bottom: 20px;
-}
-
-.zcube-login label {
-  color: #222;
-  display: block;
-}
-
-.zcube-login label span {
-  color: #fe4536;
-}
-
 .login-action input {
   width: inherit;
   height: auto;
@@ -7244,7 +7199,7 @@ p.checkout-coupon input[type="text"] {
 	color: #fff;
 	font-weight: 900;
   	content: "\f0da";
-  	font-family: "Font Awesome 5 pro";
+  	font-family: "Font Awesome 5 Free";
 	-webkit-transition:all 300ms ease;
 	-moz-transition:all 300ms ease;
 	-ms-transition:all 300ms ease;
@@ -7604,7 +7559,7 @@ p.checkout-coupon input[type="text"] {
     color: #000;
     content: "\f101";
     font-weight: 900;
-    font-family: "Font Awesome 5 Pro";
+    font-family: "Font Awesome 5 Free";
 }
 
 /*** 

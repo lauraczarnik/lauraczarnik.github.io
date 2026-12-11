@@ -105,4 +105,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/contact.html"/>
   </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/pl/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/en/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/aviso-legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/aviso-legal.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/pl/aviso-legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/aviso-legal.html"/>
+  </url>
+  <url>
+    <loc>https://lauraczarnikactriz.com/en/aviso-legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauraczarnikactriz.com/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://lauraczarnikactriz.com/pl/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauraczarnikactriz.com/en/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauraczarnikactriz.com/aviso-legal.html"/>
+  </url>
 </urlset>

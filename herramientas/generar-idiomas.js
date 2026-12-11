@@ -8,7 +8,7 @@ const vm = require("vm");
 
 const ROOT = path.join(__dirname, "..");
 const SITE = "https://lauraczarnikactriz.com/";
-const PAGES = ["index", "about", "book", "portfolio", "contact"];
+const PAGES = ["index", "about", "book", "portfolio", "contact", "privacidad", "aviso-legal"];
 const LANGS = ["es", "pl", "en"];
 const LOCALE = { en: "en_US", pl: "pl_PL" };
 const JOB = { en: "Actress", pl: "Aktorka" };

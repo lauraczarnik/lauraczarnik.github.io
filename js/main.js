@@ -291,8 +291,8 @@ $('.testimonial-active').slick({
 	speed: 1000,
 	slidesToShow: 1,
 	slidesToScroll: 1,
-    prevArrow: '<button type="button" class="slick-prev"><i class="far fa-chevron-left"></i></button>',
-	nextArrow: '<button type="button" class="slick-next"><i class="far fa-chevron-right"></i></button>',
+    prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-chevron-left"></i></button>',
+	nextArrow: '<button type="button" class="slick-next"><i class="fas fa-chevron-right"></i></button>',
 	responsive: [
 		{
 			breakpoint: 1024,
@@ -326,8 +326,8 @@ $('.testimonial-active2').slick({
   autoplaySpeed:1500,
 	infinite: true,
 	arrows: true,
-     prevArrow: '<button type="button" class="slick-prev"><i class="far fa-arrow-left"></i></button>',
-	nextArrow: '<button type="button" class="slick-next"><i class="far fa-arrow-right"></i></button>',
+     prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-arrow-left"></i></button>',
+	nextArrow: '<button type="button" class="slick-next"><i class="fas fa-arrow-right"></i></button>',
 	speed: 1000,
 	slidesToShow: 1,
 	slidesToScroll: 1,
@@ -375,8 +375,8 @@ $('.slider-nav').slick({
   centerMode: true,
   focusOnSelect: true, 
   variableWidth:true,
-    prevArrow: '<button type="button" class="slick-prev"><i class="far fa-arrow-left"></i></button>',
-	nextArrow: '<button type="button" class="slick-next"><i class="far fa-arrow-right"></i></button>',
+    prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-arrow-left"></i></button>',
+	nextArrow: '<button type="button" class="slick-next"><i class="fas fa-arrow-right"></i></button>',
 });
 // home-blog-active
 $('.home-blog-active').slick({
@@ -386,8 +386,8 @@ $('.home-blog-active').slick({
 	speed: 1000,
 	slidesToShow: 4,
 	slidesToScroll: 1,
-    prevArrow: '<button type="button" class="slick-prev"><i class="far fa-chevron-left"></i></button>',
-	nextArrow: '<button type="button" class="slick-next"><i class="far fa-chevron-right"></i></button>',
+    prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-chevron-left"></i></button>',
+	nextArrow: '<button type="button" class="slick-next"><i class="fas fa-chevron-right"></i></button>',
 	responsive: [
 		{
 			breakpoint: 1200,
@@ -423,8 +423,8 @@ $('.home-blog-active2').slick({
 	speed: 1000,
 	slidesToShow: 4,
 	slidesToScroll: 1,
-    prevArrow: '<button type="button" class="slick-prev"><i class="far fa-chevron-left"></i></button>',
-	nextArrow: '<button type="button" class="slick-next"><i class="far fa-chevron-right"></i></button>',
+    prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-chevron-left"></i></button>',
+	nextArrow: '<button type="button" class="slick-next"><i class="fas fa-chevron-right"></i></button>',
 	responsive: [
 		{
 			breakpoint: 1200,
